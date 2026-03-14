@@ -1,0 +1,13 @@
+{
+  "name": "nodepractice",
+  "version": "1.0.0",
+  "description": "A basic Node.js HTTP server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["node", "http", "server"],
+  "author": "",
+  "license": "ISC"
+}
